@@ -76,20 +76,6 @@ const Register = () => {
               />
             </div>
 
-            <div>
-              <Label>Account Type</Label>
-              <RadioGroup value={role} onValueChange={setRole} className="mt-2">
-                <div className="flex items-center space-x-2">
-                  <RadioGroupItem value="buyer" id="buyer" />
-                  <Label htmlFor="buyer">Buyer - I want to shop</Label>
-                </div>
-                <div className="flex items-center space-x-2">
-                  <RadioGroupItem value="seller" id="seller" />
-                  <Label htmlFor="seller">Seller - I want to sell products</Label>
-                </div>
-              </RadioGroup>
-            </div>
-
             <Button
               type="submit"
               className="w-full"
@@ -104,6 +90,10 @@ const Register = () => {
               Already have an account?{' '}
               <Link to="/login" className="font-medium text-primary hover:underline">
                 Sign in
+              </Link>
+              {' '}Or an Admin?{' '}
+              <Link to="/Admin" className="font-medium text-primary hover:underline">
+                Admin
               </Link>
             </p>
           </div>
